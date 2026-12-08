@@ -33,6 +33,9 @@
 <a href="https://github.com/andrefpoliveira/AdventOfCode#2025" alt="Year2025">
 				<img src="https://img.shields.io/badge/2025-09%2F12-red" />
 			</a>
+<a href="https://github.com/andrefpoliveira/AdventOfCode#2026" alt="Year2026">
+				<img src="https://img.shields.io/badge/2026-00%2F08-red" />
+			</a>
 </p>
 My solutions for the Advent Of Code 🎅🏻🎄⛄
 
@@ -255,3 +258,6 @@ Some of these solutions need some optimization tho 😄
 | 7 | [Solution](https://github.com/andrefpoliveira/AdventOfCode/blob/main/events/2025/day07.py) | - | - | 0.015 |
 | 8 | [Solution](https://github.com/andrefpoliveira/AdventOfCode/blob/main/events/2025/day08.py) | - | - | 1.518 |
 | 9 | [Solution](https://github.com/andrefpoliveira/AdventOfCode/blob/main/events/2025/day09.py) | - | - | 7.662 |
+## 2026
+| Day | Link | Part 1 Solve Time (s) | Part 2 Solve Time (s) | Total Solve Time (s) |
+|:---:|:----:|:---------------------:|:---------------------:|:--------------------:|
