@@ -7,10 +7,6 @@ from collections import Counter
 
 WAYPOINTS = "roygbv"
 
-# r r 0 6
-# r y 0 2
-# y r 2 6
-
 def _rearrange_program(inp: str) -> str:
     wp = WAYPOINTS[0] + WAYPOINTS[:0:-1]
     c = Counter(inp)
