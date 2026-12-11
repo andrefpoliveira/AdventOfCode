@@ -34,7 +34,7 @@
 				<img src="https://img.shields.io/badge/2025-09%2F12-red" />
 			</a>
 <a href="https://github.com/andrefpoliveira/AdventOfCode#2026" alt="Year2026">
-				<img src="https://img.shields.io/badge/2026-03%2F10-red" />
+				<img src="https://img.shields.io/badge/2026-03%2F11-red" />
 			</a>
 </p>
 My solutions for the Advent Of Code 🎅🏻🎄⛄
